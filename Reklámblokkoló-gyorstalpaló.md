@@ -60,3 +60,8 @@ Többféle reklámblokkoló program létezik, az alábbi fejezetben segítünk e
     - nem tud CSS-t módosítani
 - Bizonyos reklámblokkolókhoz elképzelhető, hogy hozzá kell adnod külön a hufiltert, mivel nincs a telepített szűrők között.
 - A hálózati szintű blokkoláshoz a hufilter-dns.txt szűrőt használd (lásd az előző fejezetben).
+
+### A reklámblokkolás hatásai
+Ha egy jól működő szűrőt használsz, ami nem tölti le a reklámokat egy weboldalról, akkor azt az oldal tulajdonosának bevétel kiesést okoz. A reklámozók az elért közönség alapján fizetnek a felület tulajdonosának, és ha ez a szám drasztikusan lecsökken akkor az oldal bevétel nélkül marad, és akár tönkre is mehet. Ha értékesnek tartod a tartalmat, esetleg érdemes kikapcsolni a reklámblokkolót az adott oldalon vagy akár előfizetni / támogatni az oldalt valami módon.
+
+Természetesen ez nem kötelező, abszolút a Te döntésed, a hufilter és a pluginok működését nem befolyásolja.
