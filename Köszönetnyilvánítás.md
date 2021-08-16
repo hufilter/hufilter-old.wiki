@@ -1,0 +1,15 @@
+## Köszönetnyilvánítás
+A [GitHub közreműködőkön](https://github.com/hufilter/hufilter-dev/graphs/contributors) kívül az alábbi személyek járultak hozzá (a GitHub előtt a szűrőben voltak közvetlenül listázva):
+
+* Erdős Árpád.
+* hdc
+* Keresztfalvi Béla
+* S.L.
+* Kovi
+* Bortnyák Roland
+* zamiere
+* Famlam
+* Ares2
+* Kovacs Attila
+
+Köszönet nekik érte! 
