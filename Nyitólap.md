@@ -1,3 +1,8 @@
+&nbsp;
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hufilter/hufilter-dev/master/assets/hufilter_logo.png" width="350px" alt="hufilter" />
+</p>
+
 # Köszöntünk a hufilter wiki oldalán!
 
 ## For non-hungarian speakers
