@@ -1,6 +1,6 @@
 ## Reklámblokkoló gyorstalpaló
 
-Többféle reklámblokkoló program létezik, az alábbi fejezetben segítünk ezeken nagyjából eligazodni.
+Többféle reklámblokkoló program és módszer létezik, az alábbi fejezetben segítünk ezeken nagyjából eligazodni.
 
 ### Rendszerszintű blokkolók:
   - Ezek a programok operációs rendszer szinten blokkolják a reklámokat. A nagy előnyük, hogy nincsenek kiszolgáltatva a böngésző API-jának, ezáltal gyorsabbak is, valamint nem csak az adott böngészőt képesek szűrni, hanem a rendszeren futó valamennyi programot is (pl. mobilon az alkalmazásokon belül blokkolhatók hirdetések, vagy Windowson a Steam browseren belül).
@@ -12,7 +12,7 @@ Többféle reklámblokkoló program létezik, az alábbi fejezetben segítünk e
        - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard for Mac](https://adguard.com/en/adguard-mac/overview.html) (fizetős)
      - ![](https://i.ibb.co/8XKrwts/apple.png) iPhone (iOS)
        - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard for iOS](https://adguard.com/en/adguard-ios/overview.html) (fizetős)
-       - ![](https://i.ibb.co/v1Z8GMv/ios-adblock.png) [AdBlock for iOS](https://apps.apple.com/hu/app/adblock/id691121579?l=hu) (fizetős, és ne keverd a sima böngészőbővítményes AdBlock-kal)
+       - ![](https://i.ibb.co/v1Z8GMv/ios-adblock.png) [AdBlock for iOS](https://apps.apple.com/hu/app/adblock/id691121579?l=hu) (fizetős, és ne keverd össze a sima böngészőbővítményes [AdBlock](https://chrome.google.com/webstore/detail/adblock-%E2%80%94-best-ad-blocker/gighmmpiobklfepjocnamgkkbiglidom?hl=hu)-kal)
      - ![](https://i.ibb.co/YcyHhHg/android.png) Android
        - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard for Android](https://adguard.com/en/adguard-android/overview.html) (fizetős)
        - ![](https://i.ibb.co/d7BM7X9/blokada.png) [Blokada](https://blokada.org/)
@@ -62,6 +62,6 @@ Többféle reklámblokkoló program létezik, az alábbi fejezetben segítünk e
 - A hálózati szintű blokkoláshoz a hufilter-dns.txt szűrőt használd (lásd az előző fejezetben).
 
 ### A reklámblokkolás hatásai
-Ha egy jól működő szűrőt használsz, ami nem tölti le a reklámokat egy weboldalról, akkor azt az oldal tulajdonosának bevétel kiesést okoz. A reklámozók az elért közönség alapján fizetnek a felület tulajdonosának, és ha ez a szám drasztikusan lecsökken akkor az oldal bevétel nélkül marad, és akár tönkre is mehet. Ha értékesnek tartod a tartalmat, esetleg érdemes kikapcsolni a reklámblokkolót az adott oldalon vagy akár előfizetni / támogatni az oldalt valami módon.
+Ha egy jól működő szűrőt használsz, ami nem tölti le a reklámokat egy weboldalról, akkor az az oldal tulajdonosának bevétel kiesést okoz. A reklámozók az elért közönség alapján fizetnek a felület tulajdonosának, és ha ez a szám drasztikusan lecsökken, akkor az oldal bevétel nélkül marad, és akár tönkre is mehet. Ha értékesnek tartod a tartalmat, esetleg érdemes kikapcsolni a reklámblokkolót az adott oldalon vagy akár előfizetni / támogatni az oldalt valami módon.
 
 Természetesen ez nem kötelező, abszolút a Te döntésed, a hufilter és a pluginok működését nem befolyásolja.
