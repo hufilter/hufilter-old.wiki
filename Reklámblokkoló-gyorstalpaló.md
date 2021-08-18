@@ -6,15 +6,15 @@ Többféle reklámblokkoló program és módszer létezik, az alábbi fejezetben
   - Ezek a programok operációs rendszer szinten blokkolják a reklámokat. A nagy előnyük, hogy nincsenek kiszolgáltatva a böngésző API-jának, ezáltal gyorsabbak is, valamint nem csak az adott böngészőt képesek szűrni, hanem a rendszeren futó valamennyi programot is (pl. mobilon az alkalmazásokon belül blokkolhatók hirdetések, vagy Windowson a Steam browseren belül).
   - Példák:
      - ![](https://i.ibb.co/GvrHNW6/win.png) Windows
-       - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard for Windows](https://adguard.com/en/adguard-windows/overview.html) (fizetős)
+       - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard for Windows](https://adguard.com/hu/adguard-windows/overview.html) (fizetős)
        - ![](https://i.ibb.co/P57DX8R/ad-ultimate.png) [AdBlocker Ultimate](https://adblockultimate.net/windows) (fizetős)
      - ![](https://i.ibb.co/8XKrwts/apple.png) Mac
-       - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard for Mac](https://adguard.com/en/adguard-mac/overview.html) (fizetős)
+       - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard for Mac](https://adguard.com/hu/adguard-mac/overview.html) (fizetős)
      - ![](https://i.ibb.co/8XKrwts/apple.png) iPhone (iOS)
-       - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard for iOS](https://adguard.com/en/adguard-ios/overview.html) (fizetős)
+       - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard for iOS](https://adguard.com/hu/adguard-ios/overview.html) (fizetős)
        - ![](https://i.ibb.co/v1Z8GMv/ios-adblock.png) [AdBlock for iOS](https://apps.apple.com/hu/app/adblock/id691121579?l=hu) (fizetős, és ne keverd össze a sima böngészőbővítményes [AdBlock](https://chrome.google.com/webstore/detail/adblock-%E2%80%94-best-ad-blocker/gighmmpiobklfepjocnamgkkbiglidom?hl=hu)-kal)
      - ![](https://i.ibb.co/YcyHhHg/android.png) Android
-       - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard for Android](https://adguard.com/en/adguard-android/overview.html) (fizetős)
+       - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard for Android](https://adguard.com/hu/adguard-android/overview.html) (fizetős)
        - ![](https://i.ibb.co/d7BM7X9/blokada.png) [Blokada](https://blokada.org/)
        - ![](https://i.ibb.co/xgwM72L/ytvanced.png) [YouTube Vanced](https://vancedapp.com/) (egy módosított YT app, amiben nincs reklám)
          - ![](https://i.ibb.co/xgwM72L/ytvanced.png) [Vanced Manager](https://github.com/YTVanced/VancedManager/releases)
@@ -39,8 +39,8 @@ Többféle reklámblokkoló program és módszer létezik, az alábbi fejezetben
 ### Hálózati szintű blokkolók:
   - Ezek a blokkolók hálózati szinten működnek (pl. a router szintjén, vagyis hatással vannak minden eszközre, ami az adott routerhez kapcsolódik). Segítségükkel a különböző reklámszerverek, trackerek tilthatók le. Hátrányuk, hogy ezek csak "durva" szűrésre képesek, és nem tudnak úgynevezett kozmetikai szűrést végrehajtani, tehát pl. egy weboldalról kivenni a hirdetés üresen maradt helyét, ezen kívül nem képesek blokkolni azokat a szkripteket, amelyek a hirdetésblokkolót detektálni tudják, stb. Ha lehetséges, ajánlott mellettük használni a korábbiakban említett rendszerszintű vagy böngészőbővítmény verziókat is (ezeket az adott eszközökre kell telepíteni), amik a finomabb szűréseket, módosításokat is el tudják végezni, így végeredményében a blokkolás minősége is sokkal jobb lesz.
   - Példák:
-     - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard DNS](https://adguard.com/en/adguard-dns/overview.html)
-     - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard Home](https://adguard.com/en/adguard-home/overview.html)
+     - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard DNS](https://adguard.com/hu/adguard-dns/overview.html)
+     - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard Home](https://adguard.com/hu/adguard-home/overview.html)
      - ![](https://i.ibb.co/qmmnw2Q/pihole.png) [Pi-hole](https://pi-hole.net/)
      - ![](https://i.ibb.co/9YZqry9/rethinkdns.png) [RethinkDNS](https://github.com/celzero/rethink-app)
 
