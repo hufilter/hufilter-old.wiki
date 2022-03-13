@@ -1,6 +1,6 @@
 &nbsp;
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hufilter/hufilter-dev/master/assets/hufilter_logo.png" width="350px" alt="hufilter" />
+    <img src="https://raw.githubusercontent.com/hufilter/hufilter-dev/master/assets/images/hufilter_light.png" width="450px" alt="hufilter logo light mode" />
 </p>
 
 ## Mi a hufilter? / What is hufilter?
