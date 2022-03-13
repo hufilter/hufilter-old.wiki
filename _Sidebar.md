@@ -1,8 +1,6 @@
 ## Tartalom
 - [Mi a hufilter?](https://github.com/hufilter/hufilter/wiki/Mi-a-hufilter%3F)
 - [Milyen hufilter változatok vannak?](https://github.com/hufilter/hufilter/wiki/Milyen-hufilter-változatok-vannak%3F#milyen-hufilter-változatok-vannak)
-  * [Hirdetésblokkolókhoz](https://github.com/hufilter/hufilter/wiki/Milyen-hufilter-változatok-vannak%3F#hirdetésblokkolókhoz)
-  * [DNS szűréshez](https://github.com/hufilter/hufilter/wiki/Milyen-hufilter-változatok-vannak%3F#dns-szűréshez)
 - [Reklámblokkoló gyorstalpaló](https://github.com/hufilter/hufilter/wiki/Reklámblokkoló-gyorstalpaló#reklámblokkoló-gyorstalpaló)
   * Reklámblokkolók típusai
     * [Rendszerszintű blokkolók](https://github.com/hufilter/hufilter/wiki/Reklámblokkoló-gyorstalpaló#rendszerszintű-blokkolók)
