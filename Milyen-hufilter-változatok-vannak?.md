@@ -1,18 +1,13 @@
 ## Milyen hufilter változatok vannak?
 
-### Hirdetésblokkolókhoz
-Jelenleg az alábbi hirdetésblokkolókat támogatjuk:
-* ![](https://i.ibb.co/MskKKGZ/ublock.png) [uBlock Origin](https://github.com/gorhill/uBlock) ([Feliratkozás](https://subscribe.adblockplus.org?location=https%3A%2F%2Fraw.githubusercontent.com%2Fhufilter%2Fhufilter%2Fmaster%2Fhufilter-ublock.txt&amp;title=hufilter)) (ajánlott**)
-* ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard](https://adguard.com) ([Feliratkozás](https://subscribe.adblockplus.org?location=https%3A%2F%2Fraw.githubusercontent.com%2Fhufilter%2Fhufilter%2Fmaster%2Fhufilter-adguard.txt&amp;title=hufilter)) (ajánlott**)
-* ![](https://i.ibb.co/P57DX8R/ad-ultimate.png) [AdBlocker Ultimate](https://adblockultimate.net/) ([Feliratkozás](https://subscribe.adblockplus.org?location=https%3A%2F%2Fraw.githubusercontent.com%2Fhufilter%2Fhufilter%2Fmaster%2Fhufilter-adguard.txt&amp;title=hufilter))
-* ![](https://i.ibb.co/VWkXHfW/abp.png) [Adblock Plus](https://adblockplus.org) ([Feliratkozás](https://subscribe.adblockplus.org?location=https%3A%2F%2Fraw.githubusercontent.com%2Fhufilter%2Fhufilter%2Fmaster%2Fhufilter-abp.txt&amp;title=hufilter))
-* ![](https://i.ibb.co/wy0Xqjm/ab.png) [AdBlock](https://getadblock.com/) ([Feliratkozás](https://subscribe.adblockplus.org?location=https%3A%2F%2Fraw.githubusercontent.com%2Fhufilter%2Fhufilter%2Fmaster%2Fhufilter-abp.txt&amp;title=hufilter))
+A hufilter által biztosított szűrőlisták / Filter lists provided by hufilter:
 
-** **Az AdGuard/uBlock használatát ajánljuk**, mivel azok a hufilter teljes funkcionalitását ki tudják használni. A szabályokat is ezekkel teszteljük a kiadások előtt.
+| Szűrőlista / Filter list | Hirdetések blokkolása / Block ads | Nyomkövetők blokkolása / Block trackers | Zavaró elemek blokkolása / Block annoyances | Adblock detekció blokkolása / Block adblock detectors | Fejlett szabályok / Advanced rules | DNS szűrés / DNS filtering | Ehhez ajánlott / Recommended for |
+|--- | :---: | :---: | :---: | :---: | :---: | :---: |--- |
+| [hufilter.txt](https://raw.githubusercontent.com/hufilter/hufilter/master/hufilter.txt) | :green_circle: | :red_circle: | :red_circle: | :red_circle: | :red_circle: | :red_circle: | ![](https://i.ibb.co/wy0Xqjm/ab.png) [AdBlock](https://getadblock.com/)<br> ![](https://i.ibb.co/VWkXHfW/abp.png) [Adblock Plus](https://adblockplus.org) |
+| [hufilter-abp.txt](https://raw.githubusercontent.com/hufilter/hufilter/master/hufilter-abp.txt) | :green_circle: | :green_circle: | :green_circle: | :yellow_circle: | :red_circle: | :red_circle: | ![](https://i.ibb.co/wy0Xqjm/ab.png) [AdBlock](https://getadblock.com/)<br> ![](https://i.ibb.co/VWkXHfW/abp.png) [Adblock Plus](https://adblockplus.org) |
+| [hufilter-ublock.txt](https://raw.githubusercontent.com/hufilter/hufilter/master/hufilter-ublock.txt) | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :red_circle: | ![](https://i.ibb.co/MskKKGZ/ublock.png) [uBlock Origin](https://github.com/gorhill/uBlock) |
+| [hufilter-adguard.txt](https://raw.githubusercontent.com/hufilter/hufilter/master/hufilter-adguard.txt) | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :green_circle: | :red_circle: | ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard](https://adguard.com)<br> ![](https://i.ibb.co/P57DX8R/ad-ultimate.png) [AdBlocker Ultimate](https://adblockultimate.net/) |
+| [hufilter-dns.txt](https://raw.githubusercontent.com/hufilter/hufilter/master/hufilter-dns.txt) | :yellow_circle: | :yellow_circle: | :red_circle: | :red_circle: | :red_circle: | :green_circle: | ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard Home](https://adguard.com/en/adguard-home/overview.html)<br> ![](https://i.ibb.co/qmmnw2Q/pihole.png) [Pi-hole](https://pi-hole.net/)<br> ![](https://i.ibb.co/9YZqry9/rethinkdns.png) [RethinkDNS](https://github.com/celzero/rethink-app) |
 
-### DNS szűréshez: 
-- [Szűrő link](https://raw.githubusercontent.com/hufilter/hufilter/master/hufilter-dns.txt)
-- Programok DNS szűréshez:
-  * ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard Home](https://adguard.com/en/adguard-home/overview.html)
-  * ![](https://i.ibb.co/qmmnw2Q/pihole.png) [Pi-hole](https://pi-hole.net/) 
-  * ![](https://i.ibb.co/9YZqry9/rethinkdns.png) [RethinkDNS](https://github.com/celzero/rethink-app)
+Általánosságban elmondható, hogy a legtöbb hirdetésblokkolóval működik az [Adblock Plus listánk](https://raw.githubusercontent.com/hufilter/hufilter/master/hufilter-abp.txt) / In general, [our Adblock Plus list](https://raw.githubusercontent.com/hufilter/hufilter/master/hufilter-abp.txt) works with most ad blockers.
