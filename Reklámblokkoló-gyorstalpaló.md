@@ -41,7 +41,8 @@ Példák:
   - ![](https://i.ibb.co/P57DX8R/ad-ultimate.png) [AdBlocker Ultimate](https://addons.mozilla.org/hu/firefox/addon/adblocker-ultimate/)
   - ![](https://i.ibb.co/VWkXHfW/abp.png) [Adblock Plus](https://addons.mozilla.org/hu/firefox/addon/adblock-plus/)
   - ![](https://i.ibb.co/wy0Xqjm/ab.png) [AdBlock](https://addons.mozilla.org/en-US/firefox/addon/adblock-for-firefox/)
-  - ![](https://i.ibb.co/C05vvsr/fbcontainer.png) [Facebook Container](https://addons.mozilla.org/hu/firefox/addon/facebook-container/) (ezt ajánlott telepíteni a reklámblokkoló mellé)
+  - ![](https://i.ibb.co/C05vvsr/fbcontainer.png) [Facebook Container](https://addons.mozilla.org/hu/firefox/addon/facebook-container/)
+    - Ezt ajánlott telepíteni a reklámblokkoló mellé
 
 ### Hálózati szintű blokkolók
 
@@ -69,7 +70,7 @@ Példák hálózati szintű blokkolásra:
 Mobilok esetében a rendszerszintű reklámblokkoló használata nem mindig elegendő, hiszen a reklámok letiltása nem lehetséges minden alkalmazásban, jellemzően ilyen a YouTube. Ennek az az oka, hogy a YouTube titkosított (HTTPS, https://) csatornán keresztül kommunikál, és a hirdetéseket is ezen keresztül tölti le. Ez a titkosított kommunikáció csak egy tanúsítvány telepítésével válna láthatóvá a rendszerszintű blokkoló számára, azonban a Google Android 7-től bevezette a "rendszerszintű" és a "felhasználói szintű" tanúsítványokat. Ezért hiába telepíti a rendszerszintű blokkoló a felhasználói szintű tanúsítványt, nem fog belelátni a YouTube app forgalmazásába, hogy kiszűrje a hirdetéseket, hiszen a YouTube alkalmazás úgy van beállítva, hogy csak a rendszerszintű tanúsítványokban bízzon meg. [[forrás](https://adguard.com/en/blog/android-nougat-release-and-what-does-it-mean-for-adguard-users.html)]
 
 Erre a problémára két megoldás létezik:
-1. A készülék root-olása.
+1. A készülék root-olása, hogy lehetővé váljon például a rendszerszintű tanúsítványok telepítése.
 2. A "gyári" YouTube alkalmazás lecserélése olyan alkalmazásra, ami nem tartalmaz reklámokat. Ehhez az alábbi megoldások állnak rendelkezésre Androidon:
    - ![](https://i.ibb.co/8b38FJK/newpipe-logo.png) [NewPipe](https://newpipe.net/)
      - Nyílt forráskódú YouTube kliens, amely nem használ semmilyen Google API-t/szolgáltatást, vagyis a magánszférát is tiszteletben tartja
