@@ -44,7 +44,7 @@ Többféle reklámblokkoló program és módszer létezik, az alábbi fejezetben
 ### Hálózati szintű blokkolók:
   - Ezek a blokkolók hálózati szinten működnek (pl. a router szintjén, vagyis hatással vannak minden eszközre, ami az adott routerhez kapcsolódik). Segítségükkel a különböző reklámszerverek, trackerek tilthatók le. Hátrányuk, hogy ezek csak "durva" szűrésre képesek, és nem tudnak úgynevezett kozmetikai szűrést végrehajtani, tehát pl. egy weboldalról kivenni a hirdetés üresen maradt helyét, ezen kívül nem képesek blokkolni azokat a szkripteket, amelyek a hirdetésblokkolót detektálni tudják, stb. Ha lehetséges, ajánlott mellettük használni a korábbiakban említett rendszerszintű vagy böngészőbővítmény verziókat is (ezeket az adott eszközökre kell telepíteni), amik a finomabb szűréseket, módosításokat is el tudják végezni, így végeredményében a blokkolás minősége is sokkal jobb lesz.
   - Példák:
-     - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard DNS](https://adguard.com/hu/adguard-dns/overview.html)
+     - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard DNS](https://adguard-dns.io/hu/welcome.html)
      - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard Home](https://adguard.com/hu/adguard-home/overview.html)
      - ![](https://i.ibb.co/qmmnw2Q/pihole.png) [Pi-hole](https://pi-hole.net/)
      - ![](https://i.ibb.co/9YZqry9/rethinkdns.png) [RethinkDNS](https://github.com/celzero/rethink-app)
