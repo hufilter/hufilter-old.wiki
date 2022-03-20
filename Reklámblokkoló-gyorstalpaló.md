@@ -16,9 +16,14 @@ Többféle reklámblokkoló program és módszer létezik, az alábbi fejezetben
      - ![](https://i.ibb.co/YcyHhHg/android.png) Android
        - ![](https://i.ibb.co/rch274D/adguard.png) [AdGuard for Android](https://adguard.com/hu/adguard-android/overview.html) (fizetős)
        - ![](https://i.ibb.co/d7BM7X9/blokada.png) [Blokada](https://blokada.org/)
-       - ![](https://i.ibb.co/xgwM72L/ytvanced.png) [YouTube Vanced](https://vancedapp.com/) (egy módosított YT app, amiben nincs reklám)
-         - ![](https://i.ibb.co/xgwM72L/ytvanced.png) [Vanced Manager](https://github.com/YTVanced/VancedManager/releases)
-
+       - Reklámmentes YouTube:
+         - A "gyári" YouTube alkalmazást célszerű helyettesíteni egy olyan alkalmazással, ami nem tartalmaz reklámokat.
+         - ![](https://i.ibb.co/8b38FJK/newpipe-logo.png) [NewPipe](https://newpipe.net/)
+           - Nyílt forráskódú YouTube kliens, amely nem használ semmilyen Google API-t/szolgáltatást, vagyis a magánszférát is tiszteletben tartja
+         - ![](https://i.ibb.co/xgwM72L/ytvanced.png) [Vanced Manager](https://github.com/YTVanced/VancedManager/releases) (![](https://i.ibb.co/xgwM72L/ytvanced.png) [YouTube Vanced](https://vancedapp.com/))
+           - Az eredeti YouTube alkalmazás módosított változata
+           - 2022 márciusában a Google nyomására megszűnt a projekt fejlesztése [[forrás](https://www.theverge.com/2022/3/13/22975890/youtube-vanced-app-discontinued-shutting-down-legal-reasons)]
+       
 ### Böngésző kiegészítők:
   - Ezek a reklámblokkolók kiegészítőként szolgálnak egy adott böngészőhöz (pl. Chrome vagy Firefox). Szépen teszik a dolgukat, szinte mindegyik ingyenes, azonban csak az adott böngészőben működnek és ezáltal ki is vannak szolgáltava annak, aki az adott böngészőt fejleszti (pl. Google).
     - Példák:
