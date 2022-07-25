@@ -86,7 +86,7 @@ Erre a problémára két megoldás létezik:
 
 Ha fontos számodra adataid védelme, érdemes belenézni az alábbi listákba. Olyan alternatívákat tartalmaz, amelyek tiszteletben tartják a magánszférát.
 
-- https://github.com/pluja/awesome-privacy
+- https://github.com/pluja/awesome-privacy/blob/main/README.md
 - https://maganelet.hu/
 
 ### Megjegyzések
