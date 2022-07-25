@@ -10,6 +10,7 @@
   * Egyéb
     * [Mobiltelefonok beállítása](https://github.com/hufilter/hufilter/wiki/Reklámblokkoló-gyorstalpaló#mobiltelefonok-célszerű-beállítása)
     * [Reklámmentes YouTube Androidon](https://github.com/hufilter/hufilter/wiki/Reklámblokkoló-gyorstalpaló#reklámmentes-youtube-androidon)
+    * [Adatvédelmet tiszteletben tartó szolgáltatások](https://github.com/hufilter/hufilter/wiki/Reklámblokkoló-gyorstalpaló#adatvédelmet-tiszteletben-tartó-szolgáltatások)
 - Közreműködés
   * [Szűrési irányelvek](https://github.com/hufilter/hufilter/wiki/Szűrési-irányelvek)
   * [Szűrőszabályok szerkesztése, beküldése, módosítása](https://github.com/hufilter/hufilter/wiki/Szűrőszabályok-szerkesztése,-beküldése,-módosítása)
