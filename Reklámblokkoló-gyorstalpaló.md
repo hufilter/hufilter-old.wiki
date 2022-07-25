@@ -44,6 +44,10 @@ Példák:
   - ![](https://i.ibb.co/C05vvsr/fbcontainer.png) [Facebook Container](https://addons.mozilla.org/hu/firefox/addon/facebook-container/)
     - Ezt ajánlott telepíteni a reklámblokkoló mellé
 
+Ajánlott böngészők:
+- Brave: https://brave.com/
+- Firefox: https://www.mozilla.org/hu/
+
 ### Hálózati szintű blokkolók
 
 **Ezek a blokkolók hálózati szinten működnek**, általában a router szintjén, ami azt jelenti, hogy hatással vannak minden eszközre, ami az adott wifi routerhez kapcsolódik, legyen az telefon, okos tv, stb. Segítségükkel a különböző reklámszerverek, nyomkövetők (trackerek) tilthatók le. **Fontos, hogy a hálózati szintű blokkolók nem helyettesítik az előző fejezetekben említett rendszerszintű/böngészőbővítmény reklámblokkolókat, hanem kiegészítik őket.** Hálózati szinten ugyanis csak "durva" szűrés lehetséges, vagyis letilthatók különféle szerverek, azonban attól, hogy letiltod a hirdető szerverét, a weboldalon még ott fog maradni a hirdetés üresen maradt helye, ami esztétikai hiba; illetve az oldal azt is érzékelni tudja, hogy a hirdetés nem töltődött le, vagyis a reklámblokkoló kikapcsolására is kérhet. Ezen problémákat csak finom, kozmetikai jellegű szűréssel lehet megoldani, vagyis az eszközökre - amennyiben lehetséges - telepíteni kell a rendszerszintű vagy a böngészőbővítmény verziókat is, amelyek el tudják végezni ezeket az aprólékos szűréseket is.
@@ -77,6 +81,13 @@ Erre a problémára két megoldás létezik:
    - ![](https://i.ibb.co/xgwM72L/ytvanced.png) [Vanced Manager](https://github.com/YTVanced/VancedManager/releases) (![](https://i.ibb.co/xgwM72L/ytvanced.png) [YouTube Vanced](https://vancedapp.com/))
      - Az eredeti YouTube alkalmazás módosított változata
      - 2022 márciusában a Google nyomására megszűnt a projekt fejlesztése [[forrás](https://www.theverge.com/2022/3/13/22975890/youtube-vanced-app-discontinued-shutting-down-legal-reasons)]
+
+### Adatvédelmet tiszteletben tartó szolgáltatások
+
+Ha fontos számodra adataid védelme, érdemes belenézni az alábbi listákba. Olyan alternatívákat tartalmaz, amelyek tiszteletben tartják a magánszférát.
+
+- https://github.com/pluja/awesome-privacy
+- https://maganelet.hu/
 
 ### Megjegyzések
 
