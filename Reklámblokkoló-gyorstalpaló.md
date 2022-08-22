@@ -57,7 +57,7 @@ Példák hálózati szintű blokkolásra:
   - Ez nem egy program, hanem egy távoli DNS szerver, így telepítést sem igényel és a beállítása is nagyon egyszerű.
 - <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard Home](https://adguard.com/hu/adguard-home/overview.html)
   - Letölthető program, ami elérhetővé tesz a hálózatodon egy DNS szervert, amit magadnak tudsz kialakítani.
-- <img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Pi-hole_Logo.png" width="14px"> [Pi-hole](https://pi-hole.net/)
+- <img src="https://gist.githubusercontent.com/scripthunter7/57081afb98764f69a2f5278698592cd8/raw/ca1f6fe2ae7074adb0333729442b7986e120304e/pihole_logo.svg" width="14px"> [Pi-hole](https://pi-hole.net/)
 - <a href="https://github.com/celzero/rethink-app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.rethinkdns.com/ico/app_icon_Light.svg"><img alt="RethinkDNS" src="https://www.rethinkdns.com/ico/app_icon.svg" width="14px"></picture> RethinkDNS</a>
 
 ### Mobiltelefonok célszerű beállítása
