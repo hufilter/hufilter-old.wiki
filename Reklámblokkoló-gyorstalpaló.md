@@ -14,7 +14,7 @@ Példák rendszerszintű blokkolókra:
 - <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Windows_logo_-_2021.svg" width="14px"> Windows
   - <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard for Windows](https://adguard.com/hu/adguard-windows/overview.html) (fizetős)
   - <img src="https://gist.githubusercontent.com/scripthunter7/418eb959a67d230f1f0975a222078565/raw/85854779bc661bce93b6abccea6ed56fca5c2844/adblocker_ultimate_logo.svg" width="14px"> [AdBlocker Ultimate](https://adblockultimate.net/windows) (fizetős)
-- <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg" width="14px"> Android
+- <img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Android_logo_2019_%28stacked%29.svg" width="14px"> Android
   - <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard for Android](https://adguard.com/hu/adguard-android/overview.html) (fizetős)
   - <img src="https://blokada.org/img/blokada-thumb.png" width="14px"> [Blokada](https://blokada.org/)
 - <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Apple_logo_grey.svg" width="14px"> Mac
