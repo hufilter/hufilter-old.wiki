@@ -12,16 +12,16 @@ Többféle reklámblokkoló program és módszer létezik, az alábbi fejezetben
 
 Példák rendszerszintű blokkolókra:
 - <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Windows_logo_-_2021.svg" width="14px"> Windows
-  - <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard for Windows](https://adguard.com/hu/adguard-windows/overview.html) (fizetős)
-  - <img src="https://gist.githubusercontent.com/scripthunter7/418eb959a67d230f1f0975a222078565/raw/85854779bc661bce93b6abccea6ed56fca5c2844/adblocker_ultimate_logo.svg" width="14px"> [AdBlocker Ultimate](https://adblockultimate.net/windows) (fizetős)
+  - <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard for Windows](https://adguard.com/hu/adguard-windows/overview.html) :moneybag: fizetős | :star: ajánlott
+  - <img src="https://gist.githubusercontent.com/scripthunter7/418eb959a67d230f1f0975a222078565/raw/85854779bc661bce93b6abccea6ed56fca5c2844/adblocker_ultimate_logo.svg" width="14px"> [AdBlocker Ultimate](https://adblockultimate.net/windows) :moneybag: fizetős
 - <img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Android_logo_2019_%28stacked%29.svg" width="14px"> Android
-  - <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard for Android](https://adguard.com/hu/adguard-android/overview.html) (fizetős)
+  - <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard for Android](https://adguard.com/hu/adguard-android/overview.html) :moneybag: fizetős | :star: ajánlott
   - <img src="https://blokada.org/img/blokada-thumb.png" width="14px"> [Blokada](https://blokada.org/)
 - <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Apple_logo_grey.svg" width="14px"> Mac
-  - <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard for Mac](https://adguard.com/hu/adguard-mac/overview.html) (fizetős)
+  - <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard for Mac](https://adguard.com/hu/adguard-mac/overview.html) :moneybag: fizetős | :star: ajánlott
 - <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Apple_logo_grey.svg" width="14px"> iPhone (iOS)
-  - <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard for iOS](https://adguard.com/hu/adguard-ios/overview.html) (fizetős)
-  - <img src="https://i.imgur.com/WyUB2ro.png" width="14px"> [AdBlock for iOS](https://apps.apple.com/hu/app/adblock/id691121579?l=hu) (fizetős)
+  - <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard for iOS](https://adguard.com/hu/adguard-ios/overview.html) :moneybag: fizetős | :star: ajánlott
+  - <img src="https://i.imgur.com/WyUB2ro.png" width="14px"> [AdBlock for iOS](https://apps.apple.com/hu/app/adblock/id691121579?l=hu) :moneybag: fizetős
     - Ne keverd össze a sima böngészőbővítményes [AdBlock](https://chrome.google.com/webstore/detail/adblock-%E2%80%94-best-ad-blocker/gighmmpiobklfepjocnamgkkbiglidom?hl=hu)-kal
 
 ### Böngészőkiegészítők
@@ -30,14 +30,14 @@ Példák rendszerszintű blokkolókra:
 
 Példák:
 - <img src="https://upload.wikimedia.org/wikipedia/commons/2/28/Chromium_Logo.svg" width="14px"> Chromium alapú böngészőkhöz (Google Chrome, Edge, Opera, Brave, stb.):
-  - <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/UBlock_Origin.svg" width="14px"> [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=hu)
-  - <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard](https://chrome.google.com/webstore/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg?hl=hu)
+  - <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/UBlock_Origin.svg" width="14px"> [uBlock Origin](https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm?hl=hu) :star: ajánlott
+  - <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard](https://chrome.google.com/webstore/detail/adguard-adblocker/bgnkhhnnamicmpeenaelnjfhikgbkllg?hl=hu) :star: ajánlott
   - <img src="https://gist.githubusercontent.com/scripthunter7/418eb959a67d230f1f0975a222078565/raw/85854779bc661bce93b6abccea6ed56fca5c2844/adblocker_ultimate_logo.svg" width="14px"> [AdBlocker Ultimate](https://chrome.google.com/webstore/detail/adblocker-ultimate/ohahllgiabjaoigichmmfljhkcfikeof?hl=hu)
   - <img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Adblock_Plus_2014_Logo.svg" width="14px"> [Adblock Plus](https://chrome.google.com/webstore/detail/adblock-plus-free-ad-bloc/cfhdojbkjhnklbpkdaibdccddilifddb?hl=hu)
   - <img src="https://gist.githubusercontent.com/scripthunter7/45f46156b3e4efdd13817ffc57389feb/raw/6024bd84726be876839925f328faa3afb45e0534/adblock_logo.svg" width="14px"> [AdBlock](https://chrome.google.com/webstore/detail/adblock-%E2%80%94-best-ad-blocker/gighmmpiobklfepjocnamgkkbiglidom?hl=hu)
 - <img src="https://upload.wikimedia.org/wikipedia/commons/a/a0/Firefox_logo%2C_2019.svg" width="14px"> Firefoxhoz és Firefox alapú böngészőkhöz:
-  - <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/UBlock_Origin.svg" width="14px"> [uBlock Origin](https://addons.mozilla.org/hu/firefox/addon/ublock-origin/)
-  - <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard](https://addons.mozilla.org/hu/firefox/addon/adguard-adblocker/)
+  - <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/UBlock_Origin.svg" width="14px"> [uBlock Origin](https://addons.mozilla.org/hu/firefox/addon/ublock-origin/) :star: ajánlott
+  - <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard](https://addons.mozilla.org/hu/firefox/addon/adguard-adblocker/) :star: ajánlott
   - <img src="https://gist.githubusercontent.com/scripthunter7/418eb959a67d230f1f0975a222078565/raw/85854779bc661bce93b6abccea6ed56fca5c2844/adblocker_ultimate_logo.svg" width="14px"> [AdBlocker Ultimate](https://addons.mozilla.org/hu/firefox/addon/adblocker-ultimate/)
   - <img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Adblock_Plus_2014_Logo.svg" width="14px"> [Adblock Plus](https://addons.mozilla.org/hu/firefox/addon/adblock-plus/)
   - <img src="https://gist.githubusercontent.com/scripthunter7/45f46156b3e4efdd13817ffc57389feb/raw/6024bd84726be876839925f328faa3afb45e0534/adblock_logo.svg" width="14px"> [AdBlock](https://addons.mozilla.org/en-US/firefox/addon/adblock-for-firefox/)
@@ -53,7 +53,7 @@ Ajánlott böngészők:
 **Ezek a blokkolók hálózati szinten működnek**, általában a router szintjén, ami azt jelenti, hogy hatással vannak minden eszközre, ami az adott wifi routerhez kapcsolódik, legyen az telefon, okos tv, stb. Segítségükkel a különböző reklámszerverek, nyomkövetők (trackerek) tilthatók le. **Fontos, hogy a hálózati szintű blokkolók nem helyettesítik az előző fejezetekben említett rendszerszintű/böngészőbővítmény reklámblokkolókat, hanem kiegészítik őket.** Hálózati szinten ugyanis csak "durva" szűrés lehetséges, vagyis letilthatók különféle szerverek, azonban attól, hogy letiltod a hirdető szerverét, a weboldalon még ott fog maradni a hirdetés üresen maradt helye, ami esztétikai hiba; illetve az oldal azt is érzékelni tudja, hogy a hirdetés nem töltődött le, vagyis a reklámblokkoló kikapcsolására is kérhet. Ezen problémákat csak finom, kozmetikai jellegű szűréssel lehet megoldani, vagyis az eszközökre - amennyiben lehetséges - telepíteni kell a rendszerszintű vagy a böngészőbővítmény verziókat is, amelyek el tudják végezni ezeket az aprólékos szűréseket is.
 
 Példák hálózati szintű blokkolásra:
-- <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard DNS](https://adguard-dns.io/hu/welcome.html)
+- <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard DNS](https://adguard-dns.io/hu/welcome.html) :star: ajánlott
   - Ez nem egy program, hanem egy távoli DNS szerver, így telepítést sem igényel és a beállítása is nagyon egyszerű.
 - <img src="https://gist.githubusercontent.com/scripthunter7/6378a96b61b927357f39a33d3abc5af7/raw/e306604fd548ac1b2de70d2a5d8a43017496f221/adguard_logo.svg" width="14px"> [AdGuard Home](https://adguard.com/hu/adguard-home/overview.html)
   - Letölthető program, ami elérhetővé tesz a hálózatodon egy DNS szervert, amit magadnak tudsz kialakítani.
