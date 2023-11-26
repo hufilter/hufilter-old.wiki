@@ -2,15 +2,14 @@
 - [Mi a hufilter?](https://github.com/hufilter/hufilter/wiki/Mi-a-hufilter%3F)
 - [Milyen hufilter változatok vannak?](https://github.com/hufilter/hufilter/wiki/Milyen-hufilter-változatok-vannak%3F#milyen-hufilter-változatok-vannak)
 - [Reklámblokkoló gyorstalpaló](https://github.com/hufilter/hufilter/wiki/Reklámblokkoló-gyorstalpaló)
-  * [A reklámblokkolás hatásai](https://github.com/hufilter/hufilter/wiki/Reklámblokkoló-gyorstalpaló#a-reklámblokkolás-hatásai)
-  * Reklámblokkolók típusai
-    * [Rendszerszintű blokkolók](https://github.com/hufilter/hufilter/wiki/Reklámblokkoló-gyorstalpaló#rendszerszintű-blokkolók)
-    * [Böngészőkiegészítők](https://github.com/hufilter/hufilter/wiki/Reklámblokkoló-gyorstalpaló#böngészőkiegészítők)
-    * [Hálózati szintű blokkolók](https://github.com/hufilter/hufilter/wiki/Reklámblokkoló-gyorstalpaló#hálózati-szintű-blokkolók)
-  * Egyéb
-    * [Mobiltelefonok beállítása](https://github.com/hufilter/hufilter/wiki/Reklámblokkoló-gyorstalpaló#mobiltelefonok-célszerű-beállítása)
-    * [Reklámmentes YouTube Androidon](https://github.com/hufilter/hufilter/wiki/Reklámblokkoló-gyorstalpaló#reklámmentes-youtube-androidon)
-    * [Adatvédelmet tiszteletben tartó szolgáltatások](https://github.com/hufilter/hufilter/wiki/Reklámblokkoló-gyorstalpaló#adatvédelmet-tiszteletben-tartó-szolgáltatások)
+  * [Mi a reklámblokkoló?](https://github.com/hufilter/hufilter/wiki/Rekl%C3%A1mblokkol%C3%B3-gyorstalpal%C3%B3#mi-a-rekl%C3%A1mblokkol%C3%B3)
+  * [Reklámblokkolók listája](https://github.com/hufilter/hufilter/wiki/Rekl%C3%A1mblokkol%C3%B3-gyorstalpal%C3%B3#rekl%C3%A1mblokkol%C3%B3k-list%C3%A1ja)
+    * [Rendszerszintű blokkolók](https://github.com/hufilter/hufilter/wiki/Rekl%C3%A1mblokkol%C3%B3-gyorstalpal%C3%B3#rendszerszint%C5%B1-blokkol%C3%B3k)
+    * [Böngészőbővítmények](https://github.com/hufilter/hufilter/wiki/Rekl%C3%A1mblokkol%C3%B3-gyorstalpal%C3%B3#b%C3%B6ng%C3%A9sz%C5%91b%C5%91v%C3%ADtm%C3%A9nyek)
+    * [Hálózati szintű blokkolók](https://github.com/hufilter/hufilter/wiki/Rekl%C3%A1mblokkol%C3%B3-gyorstalpal%C3%B3#h%C3%A1l%C3%B3zati-szint%C5%B1-blokkol%C3%B3k)
+  * [Reklámblokkolás mobil eszközökön](https://github.com/hufilter/hufilter/wiki/Rekl%C3%A1mblokkol%C3%B3-gyorstalpal%C3%B3#rekl%C3%A1mblokkol%C3%A1s-mobil-eszk%C3%B6z%C3%B6k%C3%B6n)
+  * [Reklámmentes YouTube Androidon](https://github.com/hufilter/hufilter/wiki/Rekl%C3%A1mblokkol%C3%B3-gyorstalpal%C3%B3#rekl%C3%A1mmentes-youtube-androidon)
+  * [Adatvédelmet tiszteletben tartó szolgáltatások](https://github.com/hufilter/hufilter/wiki/Rekl%C3%A1mblokkol%C3%B3-gyorstalpal%C3%B3#adatv%C3%A9delmet-tiszteletben-tart%C3%B3-szolg%C3%A1ltat%C3%A1sok)
 - Közreműködés
   * [Szűrési irányelvek](https://github.com/hufilter/hufilter/wiki/Szűrési-irányelvek)
   * [Szűrőszabályok szerkesztése, beküldése, módosítása](https://github.com/hufilter/hufilter/wiki/Szűrőszabályok-szerkesztése,-beküldése,-módosítása)
